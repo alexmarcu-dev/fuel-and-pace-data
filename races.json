@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "updated": "2026-11-27",
+  "races": [
+    {
+      "id": "ro-1dec",
+      "name": "Maratonul 1 Decembrie",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2026-12-01",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 10
+        },
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "ro-gerar",
+      "name": "Semimaraton Gerar",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-01-30",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 10.8
+        },
+        {
+          "km": 21.6
+        }
+      ]
+    },
+    {
+      "id": "ro-legal-half",
+      "name": "Legal Half Marathon",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-03-21",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "ro-tm21k",
+      "name": "Timișoara 21K by SportGuru",
+      "place": "Timișoara, RO",
+      "surface": "road",
+      "date": "2027-03-21",
+      "confirmed": true,
+      "series": "21k Romania Running Series",
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        },
+        {
+          "km": 5
+        }
+      ]
+    },
+    {
+      "id": "ro-bv21k",
+      "name": "Brașov 21K",
+      "place": "Brașov, RO",
+      "surface": "road",
+      "date": "2027-04-04",
+      "confirmed": false,
+      "series": "21k Romania Running Series",
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-cluj",
+      "name": "Wizz Air Cluj-Napoca Marathon",
+      "place": "Cluj-Napoca, RO",
+      "surface": "road",
+      "date": "2027-04-11",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-bih",
+      "name": "Bucharest International Half Marathon",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-04-25",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-iasi-half",
+      "name": "Semimaratonul Iași",
+      "place": "Iași, RO",
+      "surface": "road",
+      "date": "2027-04-25",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "ro-buc-half",
+      "name": "OMV Petrom Bucharest Half Marathon",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-05-09",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-bv-marathon",
+      "name": "Brașov International Marathon",
+      "place": "Brașov, RO",
+      "surface": "road",
+      "date": "2027-05-23",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-sibiu",
+      "name": "Maratonul Internațional Sibiu",
+      "place": "Sibiu, RO",
+      "surface": "road",
+      "date": "2027-05-30",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "ro-crosul-arenelor",
+      "name": "Crosul Arenelor",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-09-19",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-bz21k",
+      "name": "Buzău 21K",
+      "place": "Buzău, RO",
+      "surface": "road",
+      "date": "2027-09-26",
+      "confirmed": false,
+      "series": "21k Romania Running Series",
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        },
+        {
+          "km": 5
+        }
+      ]
+    },
+    {
+      "id": "ro-bv-festival",
+      "name": "Brașov Running Festival (10K tRUNsylvania)",
+      "place": "Brașov, RO",
+      "surface": "road",
+      "date": "2027-10-03",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 10
+        },
+        {
+          "km": 5
+        }
+      ]
+    },
+    {
+      "id": "ro-buc-marathon",
+      "name": "Bucharest Marathon",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-10-10",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-tm-marathon",
+      "name": "Timișoara City Marathon",
+      "place": "Timișoara, RO",
+      "surface": "road",
+      "date": "2027-10-24",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        }
+      ]
+    },
+    {
+      "id": "ro-buc21k",
+      "name": "Bucharest 21K",
+      "place": "București, RO",
+      "surface": "road",
+      "date": "2027-11-07",
+      "confirmed": false,
+      "series": "21k Romania Running Series",
+      "distances": [
+        {
+          "km": 21.0975
+        },
+        {
+          "km": 10
+        },
+        {
+          "km": 5
+        }
+      ]
+    },
+    {
+      "id": "ro-cheile-turzii",
+      "name": "Cheile Turzii Race",
+      "place": "Cheile Turzii, RO",
+      "surface": "trail",
+      "date": "2027-04-17",
+      "confirmed": true,
+      "distances": [
+        {
+          "label": "Semimaraton",
+          "km": 21
+        }
+      ]
+    },
+    {
+      "id": "ro-urme-pe-plai",
+      "name": "Urme pe Plai",
+      "place": "Rășinari, RO",
+      "surface": "trail",
+      "date": "2027-04-24",
+      "confirmed": false,
+      "distances": []
+    },
+    {
+      "id": "ro-ciucas-x3",
+      "name": "Ciucaș X3",
+      "place": "Cheia, RO",
+      "surface": "trail",
+      "date": "2027-04-25",
+      "confirmed": true,
+      "distances": [
+        {
+          "label": "Half",
+          "km": 21.6,
+          "dPlus": 1295
+        }
+      ]
+    },
+    {
+      "id": "ro-t100",
+      "name": "Transylvania 100",
+      "place": "Bran, RO",
+      "surface": "trail",
+      "date": "2027-05-29",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 82,
+          "dPlus": 4900
+        },
+        {
+          "km": 50,
+          "dPlus": 3300
+        },
+        {
+          "km": 30,
+          "dPlus": 2350
+        },
+        {
+          "km": 20,
+          "dPlus": 1200
+        }
+      ]
+    },
+    {
+      "id": "ro-fagaras-rocks",
+      "name": "Făgăraș Rocks",
+      "place": "Recea, RO",
+      "surface": "trail",
+      "date": "2027-06-05",
+      "confirmed": false,
+      "distances": []
+    },
+    {
+      "id": "ro-retezat",
+      "name": "Retezat SkyRace",
+      "place": "Câmpu lui Neag, RO",
+      "surface": "trail",
+      "date": "2027-06-19",
+      "confirmed": false,
+      "distances": [
+        {
+          "label": "Giants",
+          "km": 39
+        },
+        {
+          "label": "Custura",
+          "km": 29
+        },
+        {
+          "label": "Buta",
+          "km": 23
+        },
+        {
+          "km": 7
+        }
+      ]
+    },
+    {
+      "id": "ro-rosia-montana",
+      "name": "Roșia Montană Marathon",
+      "place": "Roșia Montană, RO",
+      "surface": "trail",
+      "date": "2027-06-20",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42
+        }
+      ]
+    },
+    {
+      "id": "ro-carpathia",
+      "name": "Carpathia Trail",
+      "place": "Cheile Grădiștei, RO",
+      "surface": "trail",
+      "date": "2027-07-03",
+      "confirmed": false,
+      "distances": []
+    },
+    {
+      "id": "ro-zalau-ultra",
+      "name": "Zalău Ultra Trail",
+      "place": "Zalău, RO",
+      "surface": "trail",
+      "date": "2027-07-10",
+      "confirmed": false,
+      "distances": []
+    },
+    {
+      "id": "ro-via-transilvanica",
+      "name": "Via Transilvanica Maraton",
+      "place": "RO",
+      "surface": "trail",
+      "date": "2027-08-21",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-sevilla",
+      "name": "Maratón de Sevilla",
+      "place": "Sevilla, ES",
+      "surface": "road",
+      "date": "2027-02-21",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-rome",
+      "name": "Run Rome The Marathon",
+      "place": "Roma, IT",
+      "surface": "road",
+      "date": "2027-03-14",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-paris",
+      "name": "Marathon de Paris",
+      "place": "Paris, FR",
+      "surface": "road",
+      "date": "2027-04-04",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-vienna",
+      "name": "Vienna City Marathon",
+      "place": "Viena, AT",
+      "surface": "road",
+      "date": "2027-04-18",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "eu-belgrade",
+      "name": "Belgrade Marathon",
+      "place": "Belgrad, RS",
+      "surface": "road",
+      "date": "2027-04-18",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "eu-london",
+      "name": "London Marathon",
+      "place": "Londra, GB",
+      "surface": "road",
+      "date": "2027-04-25",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-berlin",
+      "name": "Berlin Marathon",
+      "place": "Berlin, DE",
+      "surface": "road",
+      "date": "2027-09-26",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-budapest",
+      "name": "Budapest Marathon",
+      "place": "Budapesta, HU",
+      "surface": "road",
+      "date": "2027-10-10",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-amsterdam",
+      "name": "Amsterdam Marathon",
+      "place": "Amsterdam, NL",
+      "surface": "road",
+      "date": "2027-10-31",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 42.195
+        },
+        {
+          "km": 21.0975
+        }
+      ]
+    },
+    {
+      "id": "eu-athens",
+      "name": "Athens Marathon. The Authentic",
+      "place": "Atena, GR",
+      "surface": "road",
+      "date": "2027-11-07",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-valencia",
+      "name": "Maratón Valencia",
+      "place": "Valencia, ES",
+      "surface": "road",
+      "date": "2027-12-05",
+      "confirmed": false,
+      "distances": [
+        {
+          "km": 42.195
+        }
+      ]
+    },
+    {
+      "id": "eu-istria",
+      "name": "Istria 100 by UTMB",
+      "place": "Umag, HR",
+      "surface": "trail",
+      "date": "2027-04-03",
+      "confirmed": true,
+      "distances": [
+        {
+          "label": "100M",
+          "km": 160
+        },
+        {
+          "label": "100K",
+          "km": 100
+        },
+        {
+          "label": "50K",
+          "km": 50
+        },
+        {
+          "label": "20K",
+          "km": 20
+        }
+      ]
+    },
+    {
+      "id": "eu-tenerife",
+      "name": "Tenerife Bluetrail by UTMB",
+      "place": "Tenerife, ES",
+      "surface": "trail",
+      "date": "2027-04-10",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 82,
+          "dPlus": 3300
+        },
+        {
+          "km": 68,
+          "dPlus": 3600
+        },
+        {
+          "km": 47,
+          "dPlus": 2600
+        },
+        {
+          "km": 24,
+          "dPlus": 1300
+        }
+      ]
+    },
+    {
+      "id": "eu-lavaredo",
+      "name": "Lavaredo Ultra Trail by UTMB",
+      "place": "Cortina d'Ampezzo, IT",
+      "surface": "trail",
+      "date": "2027-06-25",
+      "confirmed": true,
+      "distances": [
+        {
+          "label": "Lavaredo 120K",
+          "km": 120,
+          "dPlus": 5800
+        },
+        {
+          "label": "Lavaredo 80K",
+          "km": 80,
+          "dPlus": 4600
+        },
+        {
+          "label": "Lavaredo 50K",
+          "km": 50,
+          "dPlus": 2600
+        },
+        {
+          "label": "Lavaredo 20K",
+          "km": 20,
+          "dPlus": 1000
+        }
+      ]
+    },
+    {
+      "id": "eu-val-daran",
+      "name": "Val d'Aran by UTMB",
+      "place": "Vielha, ES",
+      "surface": "trail",
+      "date": "2027-07-09",
+      "confirmed": true,
+      "distances": [
+        {
+          "km": 163,
+          "dPlus": 10000
+        },
+        {
+          "km": 110,
+          "dPlus": 6400
+        },
+        {
+          "km": 55,
+          "dPlus": 3300
+        },
+        {
+          "km": 32,
+          "dPlus": 2100
+        }
+      ]
+    },
+    {
+      "id": "eu-eiger",
+      "name": "Eiger Ultra Trail by UTMB",
+      "place": "Grindelwald, CH",
+      "surface": "trail",
+      "date": "2027-07-17",
+      "confirmed": false,
+      "distances": [
+        {
+          "label": "100M",
+          "km": 160
+        },
+        {
+          "label": "100K",
+          "km": 100
+        },
+        {
+          "label": "50K",
+          "km": 50
+        },
+        {
+          "label": "20K",
+          "km": 20
+        }
+      ]
+    },
+    {
+      "id": "eu-utmb",
+      "name": "UTMB Mont-Blanc",
+      "place": "Chamonix, FR",
+      "surface": "trail",
+      "date": "2027-08-27",
+      "confirmed": false,
+      "distances": [
+        {
+          "label": "UTMB",
+          "km": 175,
+          "dPlus": 10000
+        },
+        {
+          "label": "CCC",
+          "km": 100,
+          "dPlus": 6100
+        },
+        {
+          "label": "OCC",
+          "km": 57,
+          "dPlus": 3500
+        }
+      ]
+    }
+  ]
+}
