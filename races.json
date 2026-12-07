@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-07",
   "races": [
     {
       "id": "ro-1dec",
@@ -72,8 +72,8 @@
       "name": "Brașov 21K",
       "place": "Brașov, RO",
       "surface": "road",
-      "date": "2027-04-04",
-      "confirmed": false,
+      "date": "2027-04-18",
+      "confirmed": true,
       "series": "21k Romania Running Series",
       "distances": [
         {
@@ -172,8 +172,8 @@
       "name": "Maratonul Internațional Sibiu",
       "place": "Sibiu, RO",
       "surface": "road",
-      "date": "2027-05-30",
-      "confirmed": false,
+      "date": "2027-05-29",
+      "confirmed": true,
       "distances": [
         {
           "km": 42.195
@@ -188,8 +188,8 @@
       "name": "Crosul Arenelor",
       "place": "București, RO",
       "surface": "road",
-      "date": "2027-09-19",
-      "confirmed": false,
+      "date": "2027-09-26",
+      "confirmed": true,
       "distances": [
         {
           "km": 10
@@ -201,8 +201,8 @@
       "name": "Buzău 21K",
       "place": "Buzău, RO",
       "surface": "road",
-      "date": "2027-09-26",
-      "confirmed": false,
+      "date": "2027-10-03",
+      "confirmed": true,
       "series": "21k Romania Running Series",
       "distances": [
         {
@@ -222,7 +222,7 @@
       "place": "Brașov, RO",
       "surface": "road",
       "date": "2027-10-03",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "km": 10
@@ -276,7 +276,7 @@
       "place": "București, RO",
       "surface": "road",
       "date": "2027-11-07",
-      "confirmed": false,
+      "confirmed": true,
       "series": "21k Romania Running Series",
       "distances": [
         {
@@ -309,8 +309,8 @@
       "name": "Urme pe Plai",
       "place": "Rășinari, RO",
       "surface": "trail",
-      "date": "2027-04-24",
-      "confirmed": false,
+      "date": "2027-04-17",
+      "confirmed": true,
       "distances": []
     },
     {
@@ -334,7 +334,7 @@
       "place": "Bran, RO",
       "surface": "trail",
       "date": "2027-05-29",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "km": 82,
@@ -359,8 +359,8 @@
       "name": "Făgăraș Rocks",
       "place": "Recea, RO",
       "surface": "trail",
-      "date": "2027-06-05",
-      "confirmed": false,
+      "date": "2027-08-14",
+      "confirmed": true,
       "distances": []
     },
     {
@@ -369,7 +369,7 @@
       "place": "Câmpu lui Neag, RO",
       "surface": "trail",
       "date": "2027-06-19",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "label": "Giants",
@@ -407,7 +407,7 @@
       "place": "Cheile Grădiștei, RO",
       "surface": "trail",
       "date": "2027-07-03",
-      "confirmed": false,
+      "confirmed": true,
       "distances": []
     },
     {
@@ -425,7 +425,7 @@
       "place": "RO",
       "surface": "trail",
       "date": "2027-08-21",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "km": 42.195
@@ -535,7 +535,7 @@
       "place": "Budapesta, HU",
       "surface": "road",
       "date": "2027-10-10",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "km": 42.195
@@ -563,8 +563,8 @@
       "name": "Athens Marathon. The Authentic",
       "place": "Atena, GR",
       "surface": "road",
-      "date": "2027-11-07",
-      "confirmed": false,
+      "date": "2027-11-14",
+      "confirmed": true,
       "distances": [
         {
           "km": 42.195
@@ -698,7 +698,7 @@
       "place": "Grindelwald, CH",
       "surface": "trail",
       "date": "2027-07-17",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "label": "100M",
@@ -723,8 +723,8 @@
       "name": "UTMB Mont-Blanc",
       "place": "Chamonix, FR",
       "surface": "trail",
-      "date": "2027-08-27",
-      "confirmed": false,
+      "date": "2027-08-25",
+      "confirmed": true,
       "distances": [
         {
           "label": "UTMB",
