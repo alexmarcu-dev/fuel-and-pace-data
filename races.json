@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "races": [
     {
       "id": "ro-1dec",
@@ -577,7 +577,7 @@
       "place": "Valencia, ES",
       "surface": "road",
       "date": "2027-12-05",
-      "confirmed": false,
+      "confirmed": true,
       "distances": [
         {
           "km": 42.195
